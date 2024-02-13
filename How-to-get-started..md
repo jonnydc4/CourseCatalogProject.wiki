@@ -1,4 +1,3 @@
-# How to get started.
 ### Clone Repository
 * Make sure you become a collaborator on the GitHub repo.
 * Clone repository (using a ssh-key is recommended) Example Video: https://www.youtube.com/watch?v=snCP3c7wXw0&ab_channel=Codemify
